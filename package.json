@@ -1,0 +1,21 @@
+{
+  "name": "wdio-saucedemo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebdriverIO + Cucumber UI tests for the Sauce Demo practice shop",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "wdio run wdio.conf.js",
+    "test:headed": "HEADED=true wdio run wdio.conf.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@wdio/cli": "^9.32.0",
+    "@wdio/cucumber-framework": "^9.32.0",
+    "@wdio/globals": "^9.31.3",
+    "@wdio/local-runner": "^9.32.0",
+    "@wdio/spec-reporter": "^9.32.0",
+    "expect-webdriverio": "^7.0.1"
+  }
+}
